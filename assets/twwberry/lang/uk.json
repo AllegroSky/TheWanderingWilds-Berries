@@ -1,0 +1,210 @@
+{
+	"game:tabname-wanderingwilds": "Wandering Wilds",
+	
+	"itemdesc-fruit-beachrose": "Плоди занадто сухі для вичавлення соку.",
+	"itemdesc-pressedmash-snowberry": "Це їстимуть лише птахи.",
+
+		//bushes
+	"twwberry:block-fruitingbush-grown-beachrose-*": "Кущ троянди зморшкуватої", // Rosa rugosa - Троянда зморшкувата
+	"twwberry:block-fruitingbush-grown-bearberry-*": "Кущ мучниці", // Arctostaphylos uva-ursi - Мучниця звичайна
+	"twwberry:block-fruitingbush-grown-chokecherry-*": "Кущ черемхи віргінської", // Prunus virginiana - Черемха віргінська
+	"twwberry:block-fruitingbush-grown-honeyberry-*": "Кущ жимолості блакитної", // Lonicera caerulea - Жимолость блакитна
+	"twwberry:block-fruitingbush-grown-salmonberry-*": "Кущ малини чудової", // Rubus spectabilis
+	"twwberry:block-fruitingbush-grown-saskatoon-*": "Кущ ірги вільхолистої", // Amelanchier alnifolia - Ірга вільхолиста
+	"twwberry:block-fruitingbush-grown-seabuckthorn-*": "Кущ обліпихи", // Hippophae rhamnoides - Обліпиха звичайна
+	"twwberry:block-fruitingbush-grown-snowberry-*": "Кущ сніжноягідника", // Symphoricarpos albus - коралина біла, сніжноягідник білий чи білоягідник звичайний
+	
+	"twwberry:block-fruitingbush-wild-beachrose-*": "Дикий кущ троянди зморшкуватої",
+	"twwberry:block-fruitingbush-wild-bearberry-*": "Дикий кущ мучниці",
+	"twwberry:block-fruitingbush-wild-chokecherry-*": "Дикий кущ черемхи віргінської",
+	"twwberry:block-fruitingbush-wild-honeyberry-*": "Дикий кущ жимолості блакитної",
+	"twwberry:block-fruitingbush-wild-salmonberry-*": "Дикий кущ малини чудової",
+	"twwberry:block-fruitingbush-wild-saskatoon-*": "Дикий кущ ірги вільхолистої",
+	"twwberry:block-fruitingbush-wild-seabuckthorn-*": "Дикий кущ обліпихи",
+	"twwberry:block-fruitingbush-wild-snowberry-*": "Дикий кущ сніжноягідника",
+	
+	"twwberry:block-fruitingbushcutting-beachrose-*": "Живець троянди зморшкуватої",
+	"twwberry:block-fruitingbushcutting-bearberry-*": "Живець мучниці",
+	"twwberry:block-fruitingbushcutting-chokecherry-*": "Живець черемхи віргінської",
+	"twwberry:block-fruitingbushcutting-honeyberry-*": "Живеець жимолості блаки́тної",
+	"twwberry:block-fruitingbushcutting-salmonberry-*": "Живець малини чудової",
+	"twwberry:block-fruitingbushcutting-saskatoon-*": "Живець ірги вільхолистої",
+	"twwberry:block-fruitingbushcutting-seabuckthorn-*": "Живець обліпихи",
+	"twwberry:block-fruitingbushcutting-snowberry-*": "Живець сніжноягідника",
+	
+	  //ITEMS
+		//berries
+	"twwberry:item-fruit-beachrose": "Шипшина",
+	"twwberry:item-fruit-bearberry": "Мучниця",
+	"twwberry:item-fruit-chokecherry": "Черемха",
+	"twwberry:item-fruit-honeyberry": "Жимолость",
+	"twwberry:item-fruit-salmonberry": "Малина чудова",
+	"twwberry:item-fruit-saskatoon": "Ірга",
+	"twwberry:item-fruit-seabuckthorn": "Обліпиха",
+	"twwberry:item-fruit-snowberry": "Снігові ягоди",
+	
+		//mash
+	"twwberry:item-pressedmash-bearberry-dry": "Сухі вичавки з мучниці",
+	"twwberry:item-pressedmash-chokecherry-dry": "Сухі вичавки із черемхи",
+	"twwberry:item-pressedmash-honeyberry-dry": "Сухі вичавки із жимолості",
+	"twwberry:item-pressedmash-salmonberry-dry": "Сухі вичавки з малини чудової",
+	"twwberry:item-pressedmash-saskatoon-dry": "Сухі вичавки з ірги",
+	"twwberry:item-pressedmash-seabuckthorn-dry": "Сухі вичавки з обліпихи",
+	"twwberry:item-pressedmash-snowberry-dry": "Сухі вичавки зі снігових ягід",
+	
+	"twwberry:item-pressedmash-bearberry-wet": "Вогкі вичавки з мучниці",
+	"twwberry:item-pressedmash-chokecherry-wet": "Вогкі вичавки із черемхи",
+	"twwberry:item-pressedmash-honeyberry-wet": "Вогкі вичавки із жимолості",
+	"twwberry:item-pressedmash-salmonberry-wet": "Вогкі вичавки з малини чудової",
+	"twwberry:item-pressedmash-saskatoon-wet": "Вогкі вичавки з ірги",
+	"twwberry:item-pressedmash-seabuckthorn-wet": "Вогкі вичавки з обліпихи",
+	"twwberry:item-pressedmash-snowberry-wet": "Вогкі вичавки зі снігових ягід",
+	
+	  //LIQUID
+		//juice
+	
+	"twwberry:liquid-rosewater": "Чай із шипшини",
+	"twwberry:liquid-juice-bearberry": "Сік з мучниці",
+	"twwberry:liquid-juice-chokecherry": "Сік із черемхи",
+	"twwberry:liquid-juice-honeyberry": "Сік із жимолості",
+	"twwberry:liquid-juice-salmonberry": "Сік із малини чудової",
+	"twwberry:liquid-juice-saskatoon": "Сік з ірги",
+	"twwberry:liquid-juice-seabuckthorn": "Сік з обліпихи",
+	"twwberry:liquid-juice-snowberry": "Сік зі снігових ягід",
+	
+	"twwberry:incontainer-item-rosewater": "чаю із шипшини",
+	"twwberry:incontainer-item-juice-bearberry": "соку з мучниці",
+	"twwberry:incontainer-item-juice-chokecherry": "соку із черемхи",
+	"twwberry:incontainer-item-juice-honeyberry": "соку із жимолості",
+	"twwberry:incontainer-item-juice-salmonberry": "соку з малини чудової",
+	"twwberry:incontainer-item-juice-saskatoon": "соку з ірги",
+	"twwberry:incontainer-item-juice-seabuckthorn": "соку з обліпихи",
+	"twwberry:incontainer-item-juice-snowberry": "соку зі снігових ягід",
+
+	"twwberry:item-rosewater": "Чай із шипшини",
+	"twwberry:item-juice-bearberry": "Сік з мучниці",
+	"twwberry:item-juice-chokecherry": "Сік із черемхи",
+	"twwberry:item-juice-honeyberry": "Сік із жимолості",
+	"twwberry:item-juice-salmonberry": "Сік із малини чудової",
+	"twwberry:item-juice-saskatoon": "Сік з ірги",
+	"twwberry:item-juice-seabuckthorn": "Сік з обліпихи",
+	"twwberry:item-juice-snowberry": "Сік зі снігових ягід",
+		
+		//cider
+	"twwberry:liquid-cider-bearberry": "Вино з мучниці",
+	"twwberry:liquid-cider-chokecherry": "Вино із черемхи",
+	"twwberry:liquid-cider-honeyberry": "Вино із жимолості",
+	"twwberry:liquid-cider-salmonberry": "Вино з малини чудової",
+	"twwberry:liquid-cider-saskatoon": "Вино з ірги",
+	"twwberry:liquid-cider-seabuckthorn": "Вино з обліпихи",
+	"twwberry:liquid-cider-snowberry": "Вино зі снігових ягід",
+
+	// incontainer-item повинні бути в родовому відмінку. зразок: 10 літрів меду
+	"twwberry:incontainer-item-cider-bearberry": "вина з мучниці",
+	"twwberry:incontainer-item-cider-chokecherry": "вина із черемхи",
+	"twwberry:incontainer-item-cider-honeyberry": "вина із жимолості",
+	"twwberry:incontainer-item-cider-salmonberry": "вина з малини чудової",
+	"twwberry:incontainer-item-cider-saskatoon": "вина з ірги",
+	"twwberry:incontainer-item-cider-seabuckthorn": "вина з обліпихи",
+	"twwberry:incontainer-item-cider-snowberry": "вина зі снігових ягід",
+
+	"twwberry:item-cider-bearberry": "Вино з мучниці",
+	"twwberry:item-cider-chokecherry": "Вино із черемхи",
+	"twwberry:item-cider-honeyberry": "Вино із жимолості",
+	"twwberry:item-cider-salmonberry": "Вино з малини чудової",
+	"twwberry:item-cider-saskatoon": "Вино з ірги",
+	"twwberry:item-cider-seabuckthorn": "Вино з обліпихи",
+	"twwberry:item-cider-snowberry": "Вино зі снігових ягід",
+	
+		//spirits
+	"twwberry:liquid-spirit-bearberry": "Бренді з мучниці",
+	"twwberry:liquid-spirit-chokecherry": "Бренді із черемхи",
+	"twwberry:liquid-spirit-honeyberry": "Бренді із жимолості",
+	"twwberry:liquid-spirit-salmonberry": "Бренді з малини чудової",
+	"twwberry:liquid-spirit-saskatoon": "Бренді з ірги",
+	"twwberry:liquid-spirit-seabuckthorn": "Бренді з обліпихи",
+	"twwberry:liquid-spirit-snowberry": "Бренді зі снігових ягід",
+	
+	"twwberry:incontainer-item-spirit-bearberry": "бренді з мучниці",
+	"twwberry:incontainer-item-spirit-chokecherry": "бренді із черемхи",
+	"twwberry:incontainer-item-spirit-honeyberry": "бренді із жимолості",
+	"twwberry:incontainer-item-spirit-salmonberry": "бренді з малини чудової",
+	"twwberry:incontainer-item-spirit-saskatoon": "бренді з ірги",
+	"twwberry:incontainer-item-spirit-seabuckthorn": "бренді з обліпихи",
+	"twwberry:incontainer-item-spirit-snowberry": "бренді зі снігових ягід",
+
+	"twwberry:item-spirit-bearberry": "Бренді з мучниці",
+	"twwberry:item-spirit-chokecherry": "Бренді із черемхи",
+	"twwberry:item-spirit-honeyberry": "Бренді із жимолості",
+	"twwberry:item-spirit-salmonberry": "Бренді з малини чудової",
+	"twwberry:item-spirit-saskatoon": "Бренді з ірги",
+	"twwberry:item-spirit-seabuckthorn": "Бренді з обліпихи",
+	"twwberry:item-spirit-snowberry": "Бренді зі снігових ягід",
+	
+	  //IN MEALS
+		//items
+		
+	"twwberry:recipeingredient-item-fruit-beachrose-insturmentalcase": "шипшиною",
+	"twwberry:recipeingredient-item-fruit-bearberry-insturmentalcase": "мучницею",
+	"twwberry:recipeingredient-item-fruit-chokecherry-insturmentalcase": "черемхою",
+	"twwberry:recipeingredient-item-fruit-honeyberry-insturmentalcase": "жимолостю",
+	"twwberry:recipeingredient-item-fruit-salmonberry-insturmentalcase": "малиною чудовою",
+	"twwberry:recipeingredient-item-fruit-saskatoon-insturmentalcase": "іргою",
+	"twwberry:recipeingredient-item-fruit-seabuckthorn-insturmentalcase": "обліпихою",
+	"twwberry:recipeingredient-item-fruit-snowberry-insturmentalcase": "сніговими ягодами",
+		
+		
+	//liquids
+	// topping повинні бути в орудному відмінку. зразок: полита медом спельтова каша
+	// велику літеру можна лишати
+	"twwberry:recipeingredient-item-cider-bearberry-topping": "Вином із мучниці",
+	"twwberry:recipeingredient-item-cider-chokecherry-topping": "Вином із черемхи",
+	"twwberry:recipeingredient-item-cider-honeyberry-topping": "Вином із жимолості",
+	"twwberry:recipeingredient-item-cider-salmonberry-topping": "Вином із малини чудової",
+	"twwberry:recipeingredient-item-cider-saskatoon-topping": "Вином з ірги",
+	"twwberry:recipeingredient-item-cider-seabuckthorn-topping": "Вином з обліпихи",
+	"twwberry:recipeingredient-item-cider-snowberry-topping": "Вином зі снігових ягід",	
+		
+		//pie
+		
+	"pie-single-twwberry:fruit-beachrose-raw": "Сирий пиріг із шипшиною",
+    "pie-single-twwberry:fruit-beachrose-partbaked": "Недопечений пиріг із шипшиною",
+    "pie-single-twwberry:fruit-beachrose-perfect": "Пиріг із шипшиною",
+    "pie-single-twwberry:fruit-beachrose-charred": "Обвуглений пиріг із шипшиною",
+	
+	"pie-single-twwberry:fruit-bearberry-raw": "Сирий пиріг із мучницею",
+    "pie-single-twwberry:fruit-bearberry-partbaked": "Недопечений пиріг із мучницею",
+    "pie-single-twwberry:fruit-bearberry-perfect": "Пиріг із мучницею",
+    "pie-single-twwberry:fruit-bearberry-charred": "Обвуглений пиріг із мучницею",
+		
+	"pie-single-twwberry:fruit-chokecherry-raw": "Сирий пиріг із черемхою",
+    "pie-single-twwberry:fruit-chokecherry-partbaked": "Недопечений пиріг із черемхою",
+    "pie-single-twwberry:fruit-chokecherry-perfect": "Пиріг із черемхою",
+    "pie-single-twwberry:fruit-chokecherry-charred": "Обвуглений пиріг із черемхою",
+
+	"pie-single-twwberry:fruit-honeyberry-raw": "Сирий пиріг із жимолостю",
+    "pie-single-twwberry:fruit-honeyberry-partbaked": "Недопечений пиріг із жимолостю",
+    "pie-single-twwberry:fruit-honeyberry-perfect": "Пиріг із жимолостю",
+    "pie-single-twwberry:fruit-honeyberry-charred": "Обвуглений пиріг із жимолостю",
+
+	"pie-single-twwberry:fruit-salmonberry-raw": "Сирий пиріг із малиною чудовою",
+    "pie-single-twwberry:fruit-salmonberry-partbaked": "Недопечений пиріг із малиною чудовою",
+    "pie-single-twwberry:fruit-salmonberry-perfect": "Пиріг із малиною чудовою",
+    "pie-single-twwberry:fruit-salmonberry-charred": "Обвуглений пиріг із малиною чудовою",
+	
+	"pie-single-twwberry:fruit-saskatoon-raw": "Сирий пиріг з іргою",
+    "pie-single-twwberry:fruit-saskatoon-partbaked": "Недопечений пиріг з іргою",
+    "pie-single-twwberry:fruit-saskatoon-perfect": "Пиріг з іргою",
+    "pie-single-twwberry:fruit-saskatoon-charred": "Обвуглений пиріг з іргою",
+	
+	"pie-single-twwberry:fruit-seabuckthorn-raw": "Сирий пиріг з обліпихою",
+    "pie-single-twwberry:fruit-seabuckthorn-partbaked": "Недопечений пиріг з обліпихою",
+    "pie-single-twwberry:fruit-seabuckthorn-perfect": "Пиріг з обліпихою",
+    "pie-single-twwberry:fruit-seabuckthorn-charred": "Обвуглений пиріг з обліпихою",
+
+	"pie-single-twwberry:fruit-snowberry-raw": "Сирий пиріг зі сніговими ягодами",
+    "pie-single-twwberry:fruit-snowberry-partbaked": "Недопечений пиріг зі сніговими ягодами",
+    "pie-single-twwberry:fruit-snowberry-perfect": "Пиріг зі сніговими ягодами",
+    "pie-single-twwberry:fruit-snowberry-charred": "Обвуглений пиріг зі сніговими ягодами"
+
+}

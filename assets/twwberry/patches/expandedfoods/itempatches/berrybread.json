@@ -1,0 +1,87 @@
+[
+    /* -------------------------------- NUTRITION ------------------------------- */
+    {
+        "file": "expandedfoods:itemtypes/food/mixing/berrybread.json",
+        "op": "addmerge",
+        "path": "/attributes/expandedNutritionProps",
+        "value": {
+            "twwberry:fruitsyrupportion-rosewater": { "saturation": 5, "health": 0.8, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-bearberry": { "saturation": 6.5, "health": 0.2, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-snowberry": { "saturation": 6.5, "health": -0.2, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-honeyberry": { "saturation": 14, "health": 0.1, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-*": { "saturation": 12, "health": 0.1, "foodcategory": "Fruit" },
+        },
+        "side": "server",
+    },
+    /* --------------------------------- VISUALS -------------------------------- */
+    {
+        "file": "expandedfoods:itemtypes/food/mixing/berrybread.json",
+        "op": "addmerge",
+        "path": "/attributes/renderIngredientsByType/*-dough",
+        "value": {
+            "twwberry:candiedfruit-*": { "shape": "expandedfoods:shapes/item/food/bread/overlays/fruit/bread.json", "name": "type", "textureMap": { "fruit": "{type}" } },
+            "twwberry:fruit-*": { "shape": "expandedfoods:shapes/item/food/bread/overlays/fruit/bread.json", "name": "type", "textureMap": { "fruit": "{type}" } },
+        },
+        "side": "server",
+    },
+    {
+        "file": "expandedfoods:itemtypes/food/mixing/berrybread.json",
+        "op": "addmerge",
+        "path": "/attributes/renderIngredientsByType/@*-(syruppartbaked|partbaked)",
+        "value": {
+            "twwberry:fruitsyrupportion-*": { "shape": "expandedfoods:shapes/item/food/bread/overlays/fruit/bread.json", "name": "type", "textureMap": { "fruit": "{type}" } },
+            "twwberry:candiedfruit-*": { "shape": "expandedfoods:shapes/item/food/bread/overlays/fruit/bread.json", "name": "type", "textureMap": { "fruit": "{type}" } },
+            "twwberry:fruit-*": { "shape": "expandedfoods:shapes/item/food/bread/overlays/fruit/bread.json", "name": "type", "textureMap": { "fruit": "{type}" } },
+        },
+        "side": "server",
+    },
+    {
+        "file": "expandedfoods:itemtypes/food/mixing/berrybread.json",
+        "op": "addmerge",
+        "path": "/attributes/renderIngredientsByType/@*-(syrup|cooked)",
+        "value": {
+            "twwberry:fruitsyrupportion-*": { "shape": "expandedfoods:shapes/item/food/bread/overlays/fruit/bread.json", "name": "type", "textureMap": { "syrup": "fill-{type}" } },
+            "twwberry:candiedfruit-*": { "shape": "expandedfoods:shapes/item/food/bread/overlays/fruit/bread.json", "name": "type", "textureMap": { "fruit": "{type}" } },
+            "twwberry:fruit-*": { "shape": "expandedfoods:shapes/item/food/bread/overlays/fruit/bread.json", "name": "type", "textureMap": { "fruit": "{type}" } },
+        },
+        "side": "server",
+    },
+    {
+        "file": "expandedfoods:itemtypes/food/mixing/berrybread.json",
+        "op": "addmerge",
+        "path": "/attributes/renderIngredientsByType/@*-(syrupcharred|charred)",
+        "value": {
+            "twwberry:fruitsyrupportion-*": { "shape": "expandedfoods:shapes/item/food/bread/overlays/fruit/bread.json", "name": "type", "textureMap": { "syrup": "fill-{type}" } },
+            "twwberry:candiedfruit-*": { "shape": "expandedfoods:shapes/item/food/bread/overlays/fruit/bread.json", "name": "type", "textureMap": { "fruit": "{type}" } },
+            "twwberry:fruit-*": { "shape": "expandedfoods:shapes/item/food/bread/overlays/fruit/bread.json", "name": "type", "textureMap": { "fruit": "{type}" } },
+        },
+        "side": "server",
+    },
+
+    {
+        "dependsOn": [{ "modid": "expandedfoods" }, { "modid": "twwberry" }],
+        "file": "expandedfoods:itemtypes/food/mixing/berrybread.json",
+        "op": "addmerge",
+        "path": "/textures",
+        "value": {
+            "fill-rosewater": { "base": "twwberry:item/fill/beachrose" },
+            "fill-bearberry": { "base": "twwberry:item/fill/bearberry" },
+            "fill-chokecherry": { "base": "twwberry:item/fill/chokecherry" },
+            "fill-honeyberry": { "base": "twwberry:item/fill/honeyberry" },
+            "fill-salmonberry": { "base": "twwberry:item/fill/salmonberry" },
+            "fill-saskatoon": { "base": "twwberry:item/fill/saskatoon" },
+            "fill-seabuckthorn": { "base": "twwberry:item/fill/seabuckthorn" },
+            "fill-snowberry": { "base": "twwberry:item/fill/snowberry" },
+
+            "rosewater": { "base": "twwberry:item/compat/grainoverlay/beachrose" },
+            "beachrose": { "base": "twwberry:item/compat/grainoverlay/beachrose" },
+            "bearberry": { "base": "twwberry:item/compat/grainoverlay/bearberry" },
+            "chokecherry": { "base": "twwberry:item/compat/grainoverlay/chokecherry" },
+            "honeyberry": { "base": "twwberry:item/compat/grainoverlay/honeyberry" },
+            "salmonberry": { "base": "twwberry:item/compat/grainoverlay/salmonberry" },
+            "saskatoon": { "base": "twwberry:item/compat/grainoverlay/saskatoon" },
+            "seabuckthorn": { "base": "twwberry:item/compat/grainoverlay/seabuckthorn" },
+            "snowberry": { "base": "twwberry:item/compat/grainoverlay/snowberry" },
+        },
+    },
+]

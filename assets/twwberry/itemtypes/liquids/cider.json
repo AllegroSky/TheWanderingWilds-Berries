@@ -12,12 +12,29 @@
 			"groupBy": ["cider-*"]
 		},
 		"waterTightContainerProps": {
-			"nutritionPropsPerLitre": {
-				"satiety": 80,
-				"intoxication": 0.15,
-				"foodcategorybytype": {
-					"*": "Fruit"
-				}
+			"nutritionPropsPerLitreByType": {
+				"*-bearberry": {
+					"satiety": 80,
+					"health": 1,
+					"intoxication": 0.15,
+					"foodcategory": "Fruit"
+					},
+				"*-honeyberry": {
+					"satiety": 90,
+					"intoxication": 0.15,
+					"foodcategory": "Fruit"
+					},
+				"*-snowberry": {
+					"satiety": 70,
+					"health": -1,
+					"intoxication": 0.2,
+					"foodcategory": "Fruit"
+					},
+				"*": {
+					"satiety": 80,
+					"intoxication": 0.15,
+					"foodcategory": "Fruit"
+					}
 			},
 			"containable": true,
 			"itemsPerLitre": 100,

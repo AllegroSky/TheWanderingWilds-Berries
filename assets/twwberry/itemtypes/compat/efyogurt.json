@@ -1,0 +1,50 @@
+{
+	"code": "yogurt",
+	"inheritFrom": "expandedfoods:itemtypes/liquid/yogurt",
+	"variantgroups": [ { "code": "berry", "states": [ "rosewater", "bearberry", "chokecherry", "honeyberry", "salmonberry", "saskatoon", "seabuckthorn", "snowberry"]}],
+	
+	"attributes": {
+		"waterTightContainerProps": {
+			"texture": {"base": "twwberry:item/compat/yogurt/{berry}"},
+			"whenSpilled": { "action": "DropContents", "stack": {"type": "item", "code": "yogurt-{berry}"} },
+			"nutritionPropsPerLitreByType": { "*": {"satiety": 300, "health": 10, "foodcategory": "Dairy"} },
+		},
+		"expandedNutritionPropsByType": {
+			"*": {
+				"expandedfoods:yogurt-starter"		   : { "saturation": 3, "Health": 0.1, "foodcategory": "Dairy" },
+				"expandedfoods:yogurt-ferment"         : {"satiety": 3, "Health": 0.1, "foodcategory": "Dairy"},
+				"expandedfoods:yogurt-plain"           : {"satiety": 3, "Health": 0.1, "foodcategory": "Dairy"},
+				"expandedfoods:pasteurizedmilkportion" : {"satiety": 0, "health": 0.0, "foodcategory": "Dairy"},
+				"twwberry:fruitsyrup-rosewater" : {"satiety": 5, "health": 0.8, "foodcategory": "Fruit"},
+				"twwberry:fruitsyrup-bearberry" : {"satiety": 6.5, "health": 0.2, "foodcategory": "Fruit"},
+				"twwberry:fruitsyrup-snowberry" : {"satiety": 6.5, "health": -0.2, "foodcategory": "Fruit"},
+				"twwberry:fruitsyrup-honeyberry": {"satiety": 14, "health": 0.1, "foodcategory": "Fruit"},
+				"twwberry:fruitsyrup-*"         : {"satiety": 12, "health": 0.1, "foodcategory": "Fruit"}
+			}}
+		},
+	
+	"texture": {"base": "twwberry:item/compat/yogurt/{berry}"},
+	"creativeinventoryStacks": [{ "tabs": ["general", "liquids", "expandedfoods"],
+		  "stacks": [
+			{ "type": "block",
+			  "code": "game:woodbucket",
+			  "attributes": { "ucontents": [ {"type": "item", "code": "twwberry:yogurt-{berry}", "makefull": true} ]}
+			}]
+	}],
+	"transitionablePropsByType": {
+		"*":[{
+    			"type": "Perish",
+    			"freshHours": { "avg": 120 },
+    			"transitionHours": { "avg": 120 },
+    			"transitionedStack": { "type": "item", "code": "game:rot" },
+				"transitionRatio": 0.005
+  		},
+		{
+    			"type": "Cure",
+    			"freshHours": { "avg": 240 },
+    			"transitionHours": { "avg": 360 },
+    			"transitionedStack": { "type": "item", "code": "expandedfoods:yogurt-starter" },
+    			"transitionRatio": 1
+  		}]
+	},
+}

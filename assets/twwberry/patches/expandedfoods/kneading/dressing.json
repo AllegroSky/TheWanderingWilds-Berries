@@ -1,0 +1,30 @@
+[
+    {
+        "file": "expandedfoods:recipes/kneading/dressing.json",
+        "op": "addmerge",
+        "path": "/4/ingredients/2/inputs",
+        "value": [{ "type": "item", "code": "twwberry:fruitsyrup-*", "quantity": 10 }],
+        "side": "server", "dependsOn": [{ "modid": "expandedfoods" } ]
+    },
+    {
+        "file": "expandedfoods:recipes/kneading/dressing.json",
+        "op": "addmerge",
+        "path": "/5/ingredients/2/inputs",
+        "value": [{ "type": "item", "code": "twwberry:fruitsyrup-*", "quantity": 10 }],
+        "side": "server", "dependsOn": [{ "modid": "expandedfoods" } ]
+    },
+    {
+        "file": "expandedfoods:recipes/kneading/dressing.json",
+        "op": "addmerge",
+        "path": "/8/ingredients/3/inputs",
+        "value": [{ "type": "item", "code": "twwberry:fruitsyrup-*", "quantity": 10 }],
+        "side": "server", "dependsOn": [{ "modid": "expandedfoods" } ]
+    },
+     {
+        "file": "expandedfoods:recipes/kneading/dressing.json",
+        "op": "addmerge",
+        "path": "/9/ingredients/3/inputs",
+        "value": [{ "type": "item", "code": "twwberry:fruitsyrup-*", "quantity": 10 }],
+        "side": "server", "dependsOn": [{ "modid": "expandedfoods" } ]
+    },
+]

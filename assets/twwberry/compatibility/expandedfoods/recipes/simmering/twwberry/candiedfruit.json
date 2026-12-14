@@ -1,0 +1,42 @@
+[
+    {
+        "Ingredients": [
+            {
+                "type": "item",
+                "code": "twwberry:fruitsyrup-*",
+                "name": "fruit",
+                "allowedVariants": ["bearberry", "chokecherry", "honeyberry", "salmonberry", "saskatoon", "seabuckthorn", "snowberry"],
+                "quantity": 10,
+            },
+            {
+                "type": "item",
+                "code": "twwberry:fruit-*",
+                "name": "fruit",
+                "allowedVariants": ["bearberry", "chokecherry", "honeyberry", "salmonberry", "saskatoon", "seabuckthorn", "snowberry"],
+                "quantity": 1,
+            },
+        ],
+        "Simmering": {
+            "meltingPoint": 200,
+            "meltingDuration": 10,
+            "smeltedRatio": 1,
+            "smeltingType": "bake",
+            "smeltedStack": { "type": "item", "skipVariants": ["beachrose"], "code": "twwberry:candiedfruit-{fruit}", "quantity": 1 },
+            "requiresContainer": false,
+        },
+    },
+    {
+        "Ingredients": [
+            { "type": "item", "code": "twwberry:fruitsyrup-rosewater", "name": "fruit", "quantity": 10 },
+            { "type": "item", "code": "twwberry:fruit-beachrose", "name": "fruit", "quantity": 1 },
+        ],
+        "Simmering": {
+            "meltingPoint": 200,
+            "meltingDuration": 10,
+            "smeltedRatio": 1,
+            "smeltingType": "bake",
+            "smeltedStack": { "type": "item", "code": "twwberry:candiedfruit-beachrose", "quantity": 1 },
+            "requiresContainer": false,
+        },
+    },
+]

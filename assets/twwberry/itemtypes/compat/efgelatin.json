@@ -17,14 +17,14 @@
 		"*-honeyberry":		{ "satiety": 240, 	"health":  3, 	"foodcategory": "Fruit" },
 		"*-snowberry":		{ "satiety": 180,	"health": -4, 	"foodcategory": "Fruit" },
 		"*": 				{ "satiety": 200, 	"health":  3, 	"foodcategory": "Fruit" }
-	},
+		},
 	"transitionableProps": [{
     		"type": "Perish",
     		"freshHours": { "avg": 216 },
     		"transitionHours": { "avg": 108 },
     		"transitionedStack": { "type": "item", "code": "game:rot" },
     		"transitionRatio": 0.25
-  	}],
+		}],
 	
 	"attributes": {
 		"displaycaseable": true,
@@ -34,10 +34,18 @@
           "extraSections": [{ "title": "expandedfoods:item-handbooktitle-gelatin", "text": "expandedfoods:item-handbooktext-gelatin" }]
         },
     	"inPiePropertiesByType": {
-			"*": { "texture": "twwberry:item/compat/gelatin/{berry}", "partType": "Filling" }
-		}
-	},
-
+			"*": {
+				"texture"            : "twwberry:item/compat/gelatin/{berry}",
+				"partType"           : "Topping",
+				"toppingShapeElement": "origin/base/topping locust/*",
+				"foodCategory"       : "NoNutrition",
+				"mixingCodes"        : [
+					"cottagefruit",    "nutfruit",        "bushmeatfruit",   "poultryfruit",    "redmeatfruit",
+					"fishfruit",       "bugfruit",        "meatfruit",       "fruitmushroom",   "soyfruit",
+					"soyfruitnut",     "meatfruitveg",    "nutfruitmeatveg"
+					]
+			}}
+		},
 	"guiTransform": {
 		"translation": { "x": 3, "y": 0, "z": 0 },
 		"rotation": { "x": -28, "y": 23, "z": 180 },

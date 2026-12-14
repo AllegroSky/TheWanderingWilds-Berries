@@ -12,12 +12,24 @@
 			"groupBy": ["spirit-*"]
 		},
 		"waterTightContainerProps": {
-			"nutritionPropsPerLitre": {
-				"satiety": 80,
-				"intoxication": 1.5,
-				"foodcategorybytype": {
-					"*": "NoNutrition"
-				}
+			"nutritionPropsPerLitreByType": {
+				"*-bearberry": {
+					"satiety": 80,
+					"health": 2,
+					"intoxication": 1.5,
+					"foodcategory":"NoNutrition"
+					},
+				"*-snowberry": {
+					"satiety": 60,
+					"health": -2,
+					"intoxication": 2,
+					"foodcategory":"NoNutrition"
+					},
+				"*": {
+					"satiety": 80,
+					"intoxication": 1.5,
+					"foodcategory":"NoNutrition"
+					}
 			},
 			"containable": true,
 			"itemsPerLitre": 100,

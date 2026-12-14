@@ -1,0 +1,71 @@
+[
+    /* -------------------------------------------------------------------------- */
+    /*                                  PEMMICAN                                  */
+    /* -------------------------------------------------------------------------- */
+    {
+        "file": "expandedfoods:itemtypes/food/mixing/pemmican.json",
+        "op": "addmerge",
+        "path": "/attributes/expandedNutritionPropsByType/*-raw",
+        "value": {
+
+            "twwberry:fruitsyrupportion-rosewater": { "saturation": 5, "health": 0.8, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-bearberry": { "saturation": 6.5, "health": 0.2, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-snowberry": { "saturation": 6.5, "health": -0.2, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-honeyberry": { "saturation": 14, "health": 0.1, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-*": { "saturation": 12, "health": 0.1, "foodcategory": "Fruit" },
+
+            "twwberry:fruit-honeyberry": { "saturation": 50, "foodcategory": "Fruit" }, 
+            "twwberry:fruit-beachrose": { "saturation": 20, "health": 0.4, "foodcategory": "Fruit" }, 
+            "twwberry:fruit-bearberry": { "saturation": 30, "health": 0.1, "foodcategory": "Fruit" }, 
+            "twwberry:fruit-snowberry": { "saturation": 30, "health": -0.1, "foodcategory": "Fruit" }, 
+            "twwberry:fruit-*": { "saturation": 40, "foodcategory": "Fruit" }, 
+
+            "twwberry:dryfruit-honeyberry": { "saturation": 50, "foodcategory": "Fruit" }, 
+            "twwberry:dryfruit-beachrose": { "saturation": 20, "health": 0.4, "foodcategory": "Fruit" }, 
+            "twwberry:dryfruit-bearberry": { "saturation": 30, "health": 0.1, "foodcategory": "Fruit" }, 
+            "twwberry:dryfruit-snowberry": { "saturation": 30, "health": -0.1, "foodcategory": "Fruit" }, 
+            "twwberry:dryfruit-*": { "saturation": 40, "foodcategory": "Fruit" }, 
+            
+            "twwberry:pressedmash-honeyberry": { "saturation": 17, "foodcategory": "Fruit" }, 
+            "twwberry:pressedmash-bearberry": { "saturation": 0, "health": 0.1, "foodcategory": "Fruit" }, 
+            "twwberry:pressedmash-snowberry": { "saturation": 0, "health": -0.1, "foodcategory": "Fruit" }, 
+            "twwberry:pressedmash-*": { "saturation": 10, "foodcategory": "Fruit" }, 
+            
+        },
+        "side": "server",
+    },
+    /* -------------------------------------------------------------------------- */
+    /*                                PEMMICAN FISH                               */
+    /* -------------------------------------------------------------------------- */
+      {
+        "file": "expandedfoods:itemtypes/food/mixing/pemmicanfish.json",
+        "op": "addmerge",
+        "path": "/attributes/expandedNutritionPropsByType/*-raw",
+        "value": {
+
+            "twwberry:fruitsyrupportion-rosewater": { "saturation": 5, "health": 0.8, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-bearberry": { "saturation": 6.5, "health": 0.2, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-snowberry": { "saturation": 6.5, "health": -0.2, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-honeyberry": { "saturation": 14, "health": 0.1, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-*": { "saturation": 12, "health": 0.1, "foodcategory": "Fruit" },
+
+            "twwberry:fruit-honeyberry": { "saturation": 50, "foodcategory": "Fruit" }, 
+            "twwberry:fruit-beachrose": { "saturation": 20, "health": 0.4, "foodcategory": "Fruit" }, 
+            "twwberry:fruit-bearberry": { "saturation": 30, "health": 0.1, "foodcategory": "Fruit" }, 
+            "twwberry:fruit-snowberry": { "saturation": 30, "health": -0.1, "foodcategory": "Fruit" }, 
+            "twwberry:fruit-*": { "saturation": 40, "foodcategory": "Fruit" }, 
+
+            "twwberry:dryfruit-honeyberry": { "saturation": 50, "foodcategory": "Fruit" }, 
+            "twwberry:dryfruit-beachrose": { "saturation": 20, "health": 0.4, "foodcategory": "Fruit" }, 
+            "twwberry:dryfruit-bearberry": { "saturation": 30, "health": 0.1, "foodcategory": "Fruit" }, 
+            "twwberry:dryfruit-snowberry": { "saturation": 30, "health": -0.1, "foodcategory": "Fruit" }, 
+            "twwberry:dryfruit-*": { "saturation": 40, "foodcategory": "Fruit" }, 
+
+            "twwberry:pressedmash-honeyberry": { "saturation": 17, "foodcategory": "Fruit" }, 
+            "twwberry:pressedmash-bearberry": { "saturation": 0, "health": 0.1, "foodcategory": "Fruit" }, 
+            "twwberry:pressedmash-snowberry": { "saturation": 0, "health": -0.1, "foodcategory": "Fruit" }, 
+            "twwberry:pressedmash-*": { "saturation": 10, "foodcategory": "Fruit" }, 
+        },
+        "side": "server",
+    },
+]

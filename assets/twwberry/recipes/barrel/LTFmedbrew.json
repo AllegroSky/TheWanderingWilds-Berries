@@ -1,0 +1,25 @@
+[
+  {
+    "code": "medbrew",
+    "sealHours": 336,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "pemmican:medrefined-healbulb",
+        "litres": 1,
+        "consumeLitres": 1
+      },
+      {
+        "type": "item",
+        "code": "twwberry:fruit-{berry}",
+        "quantity": 1,
+        "skipVariants": ["*-snowberry"]
+		}
+    ],
+    "output": {
+      "type": "item",
+      "code": "pemmican:medbrew-raw",
+      "litres": 1
+    }
+  }
+]

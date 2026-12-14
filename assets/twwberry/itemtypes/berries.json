@@ -4,7 +4,7 @@
 		{ "code": "berry", "states": ["beachrose", "bearberry", "chokecherry", "honeyberry", "salmonberry", "saskatoon", "seabuckthorn", "snowberry"]} ],
 	"tagsByType" : {
 		"*-snowberry": [ "poisonous", "fruit", "berry" ],
-		"*": ["fruit", "berry"]
+		"*": ["ediblefruit", "fruit", "berry"]
 		},
 	
 	"behaviors": [

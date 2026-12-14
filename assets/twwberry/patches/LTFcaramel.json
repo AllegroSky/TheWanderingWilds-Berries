@@ -1,0 +1,41 @@
+[
+    {
+        "op": "replace",
+        "path": "/0/ingredients/B",
+        "value": {
+            "type": "item",
+            "tags": {
+                "anyOf": ["ediblefruit"]
+            }
+        },
+        "file": "pemmican:recipes/grid/caramel.json",
+        "side": "server",
+		"dependsOn": [{ "modid": "longtermfood" } ]
+    },
+    {
+        "op": "replace",
+        "path": "/1/ingredients/B",
+        "value": {
+            "type": "item",
+            "tags": {
+                "anyOf": ["ediblefruit"]
+            }
+        },
+        "file": "pemmican:recipes/grid/caramel.json",
+        "side": "server",
+		"dependsOn": [{ "modid": "longtermfood" } ]
+    },
+    {
+        "op": "replace",
+        "path": "/2/ingredients/B",
+        "value": {
+            "type": "item",
+            "tags": {
+                "anyOf": ["ediblefruit"]
+            }
+        },
+        "file": "pemmican:recipes/grid/caramel.json",
+        "side": "server",
+		"dependsOn": [{ "modid": "longtermfood" } ]
+    }
+]

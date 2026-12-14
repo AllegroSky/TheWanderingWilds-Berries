@@ -1,0 +1,58 @@
+[
+    /* -------------------------------- NUTRITION ------------------------------- */
+    {
+        "file": "expandedfoods:itemtypes/food/mixing/fruitbar.json",
+        "op": "addmerge",
+        "path": "/attributes/expandedNutritionPropsByType/*",
+        "value": {
+            "twwberry:fruitsyrupportion-rosewater": { "saturation": 5, "health": 0.8, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-bearberry": { "saturation": 6.5, "health": 0.2, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-snowberry": { "saturation": 6.5, "health": -0.2, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-honeyberry": { "saturation": 14, "health": 0.1, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-*": { "saturation": 12, "health": 0.1, "foodcategory": "Fruit" },
+        },
+        "side": "server",
+    },
+    /* --------------------------------- VISUALS -------------------------------- */
+
+     {
+        "file": "expandedfoods:itemtypes/food/mixing/fruitbar.json",
+        "op": "addmerge",
+        "path": "/attributes/renderIngredients",
+        "value": {
+            "twwberry:fruit-*": { "shape": "expandedfoods:shapes/item/food/fruitbar/overlay.json", "name": "overlay", "textureMap": { "overlay": "{overlay}O" } },
+            "twwberry:dryfruit-*": { "shape": "expandedfoods:shapes/item/food/fruitbar/overlay.json", "name": "overlay", "textureMap": { "overlay": "{overlay}O" } },
+            "twwberry:candiedfruit-*": { "shape": "expandedfoods:shapes/item/food/fruitbar/overlay.json", "name": "overlay", "textureMap": { "overlay": "{overlay}O" } },
+            "twwberry:gelatin-*": { "shape": "expandedfoods:shapes/item/food/fruitbar/filling.json", "name": "filling", "textureMap": { "filling": "{filling}F" } },
+            "twwberry:yogurt-*": { "shape": "expandedfoods:shapes/item/food/fruitbar/filling.json", "name": "filling", "textureMap": { "filling": "{filling}F" } },
+        },
+        "side": "server",
+    },
+    {
+        "file": "expandedfoods:itemtypes/food/mixing/fruitbar.json",
+        "op": "addmerge",
+        "path": "/textures",
+        "value": {
+            "rosewaterO": { "base": "twwberry:item/compat/grainoverlay/beachrose" },
+            "beachroseO": { "base": "twwberry:item/compat/grainoverlay/beachrose" },
+            "bearberryO": { "base": "twwberry:item/compat/grainoverlay/bearberry" },
+            "chokecherryO": { "base": "twwberry:item/compat/grainoverlay/chokecherry" },
+            "honeyberryO": { "base": "twwberry:item/compat/grainoverlay/honeyberry" },
+            "salmonberryO": { "base": "twwberry:item/compat/grainoverlay/salmonberry" },
+            "saskatoonO": { "base": "twwberry:item/compat/grainoverlay/saskatoon" },
+            "seabuckthornO": { "base": "twwberry:item/compat/grainoverlay/seabuckthorn" },
+            "snowberryO": { "base": "twwberry:item/compat/grainoverlay/snowberry" },
+
+            "rosewaterF": { "base": "twwberry:item/compat/gelatin/rosewater" },
+            "beachroseF": { "base": "twwberry:item/compat/gelatin/rosewater" },
+            "bearberryF": { "base": "twwberry:item/compat/gelatin/bearberry" },
+            "chokecherryF": { "base": "twwberry:item/compat/gelatin/chokecherry" },
+            "honeyberryF": { "base": "twwberry:item/compat/gelatin/honeyberry" },
+            "salmonberryF": { "base": "twwberry:item/compat/gelatin/salmonberry" },
+            "saskatoonF": { "base": "twwberry:item/compat/gelatin/saskatoon" },
+            "seabuckthornF": { "base": "twwberry:item/compat/gelatin/seabuckthorn" },
+            "snowberryF": { "base": "twwberry:item/compat/gelatin/snowberry" },
+        },
+        "side": "server",
+    },
+]

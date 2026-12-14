@@ -1,0 +1,55 @@
+[
+    /* ------------------------------- FRUIT EXTRA ------------------------------ */
+     {
+        "file": "efmealsmodule:recipes/mixing/salad.json",
+        "op": "addmerge",
+        "path": "/ingredients/7/validStacks",
+        "value": [
+            { "type": "item", "code": "twwberry:fruit-*", "shapeElement": "bowl/fruit 1/*" },
+            { "type": "item", "code": "twwberry:dryfruit-bearberry", "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "berry-bearberry"] },
+            { "type": "item", "code": "twwberry:dryfruit-chokecherry", "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "berry-chokecherry"] },
+            { "type": "item", "code": "twwberry:dryfruit-honeyberry", "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "berry-honeyberry"] },
+            { "type": "item", "code": "twwberry:dryfruit-salmonberry", "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "berry-salmonberry"] },
+            { "type": "item", "code": "twwberry:dryfruit-saskatoon", "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "berry-saskatoon"] },
+            { "type": "item", "code": "twwberry:dryfruit-seabuckthorn", "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "berry-seabuckthorn"] },
+            { "type": "item", "code": "twwberry:dryfruit-snowberry", "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "berry-snowberry"] },
+            { "type": "item", "code": "twwberry:dryfruit-beachrose", "shapeElement": "bowl/fruit 1/*", "textureMapping": ["fruit", "berry-beachrose"] },
+        ],
+        "side": "server", "dependsOn": [{ "modid": "efmealsmodule" } ]
+    },
+    /* ------------------------------ FRUIT EXTRA 2 ----------------------------- */
+        {
+        "file": "efmealsmodule:recipes/mixing/salad.json",
+        "op": "addmerge",
+        "path": "/ingredients/8/validStacks",
+        "value": [
+            { "type": "item", "code": "twwberry:fruit-*", "shapeElement": "bowl/fruit 2/*" },
+            { "type": "item", "code": "twwberry:dryfruit-bearberry", "shapeElement": "bowl/fruit 2/*", "textureMapping": ["fruit", "berry-bearberry"] },
+            { "type": "item", "code": "twwberry:dryfruit-chokecherry", "shapeElement": "bowl/fruit 2/*", "textureMapping": ["fruit", "berry-chokecherry"] },
+            { "type": "item", "code": "twwberry:dryfruit-honeyberry", "shapeElement": "bowl/fruit 2/*", "textureMapping": ["fruit", "berry-honeyberry"] },
+            { "type": "item", "code": "twwberry:dryfruit-salmonberry", "shapeElement": "bowl/fruit 2/*", "textureMapping": ["fruit", "berry-salmonberry"] },
+            { "type": "item", "code": "twwberry:dryfruit-saskatoon", "shapeElement": "bowl/fruit 2/*", "textureMapping": ["fruit", "berry-saskatoon"] },
+            { "type": "item", "code": "twwberry:dryfruit-seabuckthorn", "shapeElement": "bowl/fruit 2/*", "textureMapping": ["fruit", "berry-seabuckthorn"] },
+            { "type": "item", "code": "twwberry:dryfruit-snowberry", "shapeElement": "bowl/fruit 2/*", "textureMapping": ["fruit", "berry-snowberry"] },
+            { "type": "item", "code": "twwberry:dryfruit-beachrose", "shapeElement": "bowl/fruit 2/*", "textureMapping": ["fruit", "berry-beachrose"] },
+        ],
+        "side": "server", "dependsOn": [{ "modid": "efmealsmodule" } ]
+    },
+	/* ------------------------------ TOPPING SAUCE ----------------------------- */
+    {
+        "file": "efmealsmodule:recipes/mixing/salad.json",
+        "op": "addmerge",
+        "path": "/ingredients/9/validStacks",
+        "value": [
+            { "type": "item", "code": "twwberry:fruitsyrup-rosewater", "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "rosewatersyrup"] },
+            { "type": "item", "code": "twwberry:fruitsyrup-bearberry", "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "bearberrysyrup"] },
+            { "type": "item", "code": "twwberry:fruitsyrup-chokecherry", "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "chokecherrysyrup"] },
+            { "type": "item", "code": "twwberry:fruitsyrup-honeyberry", "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "honeyberrysyrup"] },
+            { "type": "item", "code": "twwberry:fruitsyrup-salmonberry", "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "salmonberrysyrup"] },
+            { "type": "item", "code": "twwberry:fruitsyrup-saskatoon", "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "saskatoonsyrup"] },
+            { "type": "item", "code": "twwberry:fruitsyrup-seabuckthorn", "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "seabuckthornsyrup"] },
+            { "type": "item", "code": "twwberry:fruitsyrup-snowberry", "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "snowberrysyrup"] },
+        ],
+        "side": "server", "dependsOn": [{ "modid": "efmealsmodule" } ]
+    },
+]

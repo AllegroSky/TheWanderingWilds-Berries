@@ -1,0 +1,24 @@
+[
+       {
+        "file": "expandedfoods:recipes/kneading/muffinsyrup.json",
+        "op": "addmerge",
+        "path": "/0/ingredients/0/inputs",
+        "value": [{ "type": "item", "code": "twwberry:fruitsyrup-*", "quantity": 10 }],
+        "side": "server", "dependsOn": [{ "modid": "expandedfoods" } ]
+    },
+      {
+        "file": "expandedfoods:recipes/kneading/muffinsyrup.json",
+        "op": "addmerge",
+        "path": "/1/ingredients/0/inputs",
+        "value": [{ "type": "item", "code": "twwberry:fruitsyrup-*", "quantity": 10 }],
+        "side": "server", "dependsOn": [{ "modid": "expandedfoods" } ]
+    },
+      {
+        "file": "expandedfoods:recipes/kneading/muffinsyrup.json",
+        "op": "addmerge",
+        "path": "/2/ingredients/0/inputs",
+        "value": [{ "type": "item", "code": "twwberry:fruitsyrup-*", "quantity": 10 }],
+        "side": "server", "dependsOn": [{ "modid": "expandedfoods" } ]
+    },
+
+]

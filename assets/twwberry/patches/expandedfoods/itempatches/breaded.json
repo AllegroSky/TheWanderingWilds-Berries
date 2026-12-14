@@ -1,0 +1,85 @@
+[
+    /* -------------------------------------------------------------------------- */
+    /*                                BREADED BALL                                */
+    /* -------------------------------------------------------------------------- */
+      {
+        "file": "expandedfoods:itemtypes/food/mixing/breadedball.json",
+        "op": "addmerge",
+        "path": "/attributes/expandedNutritionProps",
+        "value": {
+            "twwberry:fruitsyrupportion-rosewater": { "saturation": 5, "health": 0.8, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-bearberry": { "saturation": 6.5, "health": 0.2, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-snowberry": { "saturation": 6.5, "health": -0.2, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-honeyberry": { "saturation": 14, "health": 0.1, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-*": { "saturation": 12, "health": 0.1, "foodcategory": "Fruit" },
+        },
+        "side": "server",
+    },
+  
+    
+    /* -------------------------------------------------------------------------- */
+    /*                             BREADED FISH NUGGET                            */
+    /* -------------------------------------------------------------------------- */
+     {
+        "file": "expandedfoods:itemtypes/food/mixing/breadedfishnugget.json",
+        "op": "addmerge",
+        "path": "/attributes/expandedNutritionProps",
+        "value": {
+            "twwberry:fruitsyrupportion-rosewater": { "saturation": 5, "health": 0.8, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-bearberry": { "saturation": 6.5, "health": 0.2, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-snowberry": { "saturation": 6.5, "health": -0.2, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-honeyberry": { "saturation": 14, "health": 0.1, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-*": { "saturation": 12, "health": 0.1, "foodcategory": "Fruit" },
+        },
+        "side": "server",
+    },
+    /* -------------------------------------------------------------------------- */
+    /*                             BREADED MEAT NUGGET                            */
+    /* -------------------------------------------------------------------------- */
+    {
+        "file": "expandedfoods:itemtypes/food/mixing/breadedmeatnugget.json",
+        "op": "addmerge",
+        "path": "/attributes/expandedNutritionProps",
+        "value": {
+            "twwberry:fruitsyrupportion-rosewater": { "saturation": 5, "health": 0.8, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-bearberry": { "saturation": 6.5, "health": 0.2, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-snowberry": { "saturation": 6.5, "health": -0.2, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-honeyberry": { "saturation": 14, "health": 0.1, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-*": { "saturation": 12, "health": 0.1, "foodcategory": "Fruit" },
+        },
+        "side": "server",
+    },
+    /* -------------------------------------------------------------------------- */
+    /*                              BREADED MUSHROOM                              */
+    /* -------------------------------------------------------------------------- */
+     {
+        "file": "expandedfoods:itemtypes/food/mixing/breadedmushroom.json",
+        "op": "addmerge",
+        "path": "/attributes/expandedNutritionProps",
+        "value": {
+            "twwberry:fruitsyrupportion-rosewater": { "saturation": 5, "health": 0.8, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-bearberry": { "saturation": 6.5, "health": 0.2, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-snowberry": { "saturation": 6.5, "health": -0.2, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-honeyberry": { "saturation": 14, "health": 0.1, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-*": { "saturation": 12, "health": 0.1, "foodcategory": "Fruit" },
+        },
+        "side": "server",
+    },
+    /* -------------------------------------------------------------------------- */
+    /*                              BREADED VEGETABLE                             */
+    /* -------------------------------------------------------------------------- */
+    {
+        "file": "expandedfoods:itemtypes/food/mixing/breadedvegetable.json",
+        "op": "addmerge",
+        "path": "/attributes/expandedNutritionProps",
+        "value": {
+            "twwberry:fruitsyrupportion-rosewater": { "saturation": 5, "health": 0.8, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-bearberry": { "saturation": 6.5, "health": 0.2, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-snowberry": { "saturation": 6.5, "health": -0.2, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-honeyberry": { "saturation": 14, "health": 0.1, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-*": { "saturation": 12, "health": 0.1, "foodcategory": "Fruit" },
+        },
+        "side": "server",
+    },
+  
+]

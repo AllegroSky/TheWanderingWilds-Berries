@@ -7,7 +7,7 @@
 	"textureHeight": 4,
 	"textures": {
 		"fruit": "twwberry:item/berries/honeyberry",
-		"leaf": "twwberry:item/berries/honeyberryleaf",
+		"leaf": "twwberry:item/berries/honeyberryleaf"
 	},
 	"elements": [
 		{
@@ -389,4 +389,5 @@
 				}
 			]
 		}
-	]}
+	]
+}

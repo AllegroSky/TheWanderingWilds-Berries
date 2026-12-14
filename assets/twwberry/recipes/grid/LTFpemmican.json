@@ -1,0 +1,81 @@
+[
+{
+	"ingredientPattern": "_S_,BBB,MFM",
+	"ingredients": {
+		"S": { "type": "item", "code": "game:hammer-*", "isTool": true, "toolDurabilityCost": 5 },
+		"B": { "type": "item", "tags": { "anyOf": ["ediblefruit"] }},
+		"M": { "type": "item", "tags": { "anyOf": ["rawmeat"] }, "quantity": 2  },
+		"F": { "type": "item", "tags": { "anyOf": ["fat"] }}
+	},
+	"width": 3,
+	"height": 3,
+	"shapeless": false,
+	"output": { "type": "item", "code": "pemmican:pemmican-raw", "quantity": 1 }
+},
+{
+	"ingredientPattern": "_S_,BBB,MFM",
+	"ingredients": {
+		"S": { "type": "item", "code": "game:club-generic-wood", "isTool": true, "toolDurabilityCost": 5 },
+		"B": { "type": "item", "tags": { "anyOf": ["ediblefruit"] }},
+		"M": { "type": "item", "tags": { "anyOf": ["rawmeat"] }, "quantity": 2  },
+		"F": { "type": "item", "tags": { "anyOf": ["fat"] }}
+	},
+	"width": 3,
+	"height": 3,
+	"shapeless": false,
+	"output": { "type": "item", "code": "pemmican:pemmican-raw", "quantity": 1 }
+},
+{
+	"ingredientPattern": "_S_,BBB,MFM",
+	"ingredients": {
+		"S": { "type": "item", "code": "game:stone-*", "quantity": 2, "isTool": true },
+		"B": { "type": "item", "tags": { "anyOf": ["ediblefruit"] }},
+		"M": { "type": "item", "tags": { "anyOf": ["rawmeat"] }, "quantity": 2  },
+		"F": { "type": "item", "tags": { "anyOf": ["fat"] }}
+	},
+	"width": 3,
+	"height": 3,
+	"shapeless": false,
+	"output": { "type": "item", "code": "pemmican:pemmican-raw", "quantity": 1 }
+},
+
+{
+	"ingredientPattern": "_S_,BBB,MFM",
+	"ingredients": {
+		"S": { "type": "item", "code": "game:hammer-*", "isTool": true, "toolDurabilityCost": 5 },
+		"B": { "type": "item", "tags": { "anyOf": ["ediblefruit"] }},
+		"M": { "type": "item", "tags": { "anyOf": ["curedmeat"] }, "quantity": 2  },
+		"F": { "type": "item", "tags": { "anyOf": ["fat"] }}
+	},
+	"width": 3,
+	"height": 3,
+	"shapeless": false,
+	"output": { "type": "item", "code": "pemmican:pemmican-salt", "quantity": 1 }
+},
+{
+	"ingredientPattern": "_S_,BBB,MFM",
+	"ingredients": {
+		"S": { "type": "item", "code": "game:club-generic-wood", "isTool": true, "toolDurabilityCost": 5 },
+		"B": { "type": "item", "tags": { "anyOf": ["ediblefruit"] }},
+		"M": { "type": "item", "tags": { "anyOf": ["curedmeat"] }, "quantity": 2  },
+		"F": { "type": "item", "tags": { "anyOf": ["fat"] }}
+	},
+	"width": 3,
+	"height": 3,
+	"shapeless": false,
+	"output": { "type": "item", "code": "pemmican:pemmican-salt", "quantity": 1 }
+},
+{
+	"ingredientPattern": "_S_,BBB,MFM",
+	"ingredients": {
+		"S": { "type": "item", "code": "game:stone-*", "quantity": 2, "isTool": true },
+		"B": { "type": "item", "tags": { "anyOf": ["ediblefruit"] }},
+		"M": { "type": "item", "tags": { "anyOf": ["curedmeat"] }, "quantity": 2  },
+		"F": { "type": "item", "tags": { "anyOf": ["fat"] }}
+	},
+	"width": 3,
+	"height": 3,
+	"shapeless": false,
+	"output": { "type": "item", "code": "pemmican:pemmican-salt", "quantity": 1 }
+}
+]

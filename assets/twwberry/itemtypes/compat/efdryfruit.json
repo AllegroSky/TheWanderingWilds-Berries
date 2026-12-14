@@ -1,10 +1,7 @@
 {
-	"code": "efdryfruit",
+	"code": "dryfruit",
 	"variantgroups": [
 		{ "code": "berry", "states": ["beachrose", "bearberry", "chokecherry", "honeyberry", "salmonberry", "saskatoon", "seabuckthorn", "snowberry"]} ],
-	
-	"behaviors": [
-		{ "name": "GroundStorable", "properties": {"layout": "Quadrants", "collisionBox": { "x1": 0, "y1": 0, "z1": 0, "x2": 1, "y2": 0.125, "z2": 1 } }}],
 		
 	"creativeinventory": { "general": [ "*" ], "wanderingwilds": [ "*" ], "items": [ "*" ] },
 	"maxStackSize": 64,
@@ -19,28 +16,52 @@
 		},
 		
 	"nutritionPropsByType": {
-		"*-beachrose": 	 { "satiety": 40, "health": 4, 	"foodcategory": "Fruit" },
-		"*-bearberry": 	 { "satiety": 60, "health": 1, 	"foodcategory": "Fruit" },
-		"*-honeyberry":  { "satiety": 100, 				"foodcategory": "Fruit" },
-		"*-snowberry":   { "satiety": 60, "health": -1, "foodcategory": "Fruit" },
-		"*": 			 { "satiety": 80, 				"foodcategory": "Fruit" }
-		},
-		
+		"*-beachrose" : {"satiety": 35, "health":  4, "foodcategory": "Fruit"},
+		"*-bearberry" : {"satiety": 50, "health":  1, "foodcategory": "Fruit"},
+		"*-honeyberry": {"satiety": 90,               "foodcategory": "Fruit"},
+		"*-snowberry" : {"satiety": 35, "health": -1, "foodcategory": "Fruit"},
+		"*"           : {"satiety": 70,               "foodcategory": "Fruit"}
+	},
+	
 	"attributes": {
-		"foodTags": ["{berry}", "fruit"],
-		"handbook": { "groupBy": ["fruit-*"] },	
-		"extraSections": [{ "title": "expandedfoods:item-handbooktitle-dryfruit", "text": "expandedfoods:item-handbooktext-dryfruit" }],
-		"nutritionPropsWhenInMeal": {
-			"satietyByType":  
-				{ "*":  120 }, 
-			"foodcategory": "Fruit"
+		"displaycaseable": true,
+		"shelvable"      : true,
+		"handbook": {
+			"groupBy": ["dryfruit-*"],
+			"extraSections": [ {"title": "expandedfoods:item-handbooktitle-dryfruit", "text": "expandedfoods:item-handbooktext-dryfruit"} ]
+			},
+		"nutritionPropsWhenInMealByType": {
+			"*-beachrose" : {"satiety":  50, "health":  4, "foodcategory": "Fruit"},
+			"*-bearberry" : {"satiety":  70, "health":  1, "foodcategory": "Fruit"},
+			"*-honeyberry": {"satiety": 110,               "foodcategory": "Fruit"},
+			"*-snowberry" : {"satiety":  70, "health": -1, "foodcategory": "Fruit"},
+			"*"           : {"satiety":  90,               "foodcategory": "Fruit"}
 			},
 		"eatHealthEffectDurationSec": 10,
 		"eatHealthEffectTicks": 10,
-		"inPiePropertiesByType": {
-			"*": { "texture": "item/fill/{berry}", "partType": "Filling" }
+		
+		"bakingPropertiesByType": {
+			"*": {
+				"temp"       : 100,
+				"levelFrom"  : 0.5,
+				"levelTo"    : 1.0,
+				"startScaleY": 0.8,
+				"endScaleY"  : 0.8,
+				"initialCode": "twwberry:fruit-{berry}"}
 			},
-			"groundStorageTransformByType": {
+			
+		"inPiePropertiesByType": {
+			"*": {
+				"texture" : "twwberry:item/fill/{berry}",
+				"partType": "Filling",
+				"mixingCodes": [
+					"cottagefruit",    "nutfruit",        "bushmeatfruit",   "poultryfruit",    "redmeatfruit",
+					"fishfruit",       "bugfruit",        "meatfruit",       "fruitmushroom",   "soyfruit",
+					"soyfruitnut",     "meatfruitveg",    "nutfruitmeatveg"
+			]}
+		},
+			
+		"groundStorageTransformByType": {
 				"*-beachrose": {
 					"origin": { "x": 0.5, "y": 0, "z": 0.5 },
 					"rotation": { "x": 0, "y": -74, "z": 0 },
@@ -74,6 +95,10 @@
 					}
 				}
 		},
+	"behaviors": [{
+		"name": "GroundStorable", "properties": { "layout" : "messy12", "collisionBox": {"x1": 0, "y1": 0, "z1": 0, "x2": 1, "y2": 0.125, "z2": 1 }}
+		}],
+		
 	"guiTransformByType": {
 		"*-beachrose": {
 			"translation": { "x": 2, "y": 0, "z": 0 },

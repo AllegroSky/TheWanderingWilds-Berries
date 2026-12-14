@@ -1,0 +1,63 @@
+[ 
+  {
+	"op": "addmerge",
+	"path": "/tags",
+	"value": ["ediblefruit"],
+	"file": "game:itemtypes/food/fruit.json",
+	"side": "server"
+  },
+  {
+	"op": "addmerge",
+	"path": "/tagsByType",
+	"value":{
+		"fish-raw": ["rawmeat"],
+		"fish-cured": ["rawmeat"]
+		},
+	"file": "game:itemtypes/food/fishfillet.json",
+	"side": "server"
+  },
+  {
+	"op": "addmerge",
+	"path": "/tagsByType",
+	"value": {
+		"redmeat-raw": ["rawmeat"],
+		"redmeat-cured": ["curedmeat"]
+		},
+	"file": "game:itemtypes/food/redmeat.json",
+	"side": "server"
+  },
+  {
+	"op": "addmerge",
+	"path": "/tagsByType",
+	"value": {
+		"bushmeat-raw": ["rawmeat"],
+		"bushmeat-cured": ["curedmeat"]
+		},
+	"file": "game:itemtypes/food/bushmeat.json",
+	"side": "server"
+  },
+  {
+	"op": "addmerge",
+	"path": "/tagsByType",
+	"value":{
+		"poultry-raw": ["rawmeat"],
+		"poultry-cured": ["curedmeat"]
+		},
+	"file": "game:itemtypes/food/poultry.json",
+	"side": "server"
+  },
+  {
+	"op": "addmerge",
+	"path": "/tags",
+	"value": ["fat"],
+	"file": "game:itemtypes/resource/fat.json",
+	"side": "server"
+  },
+  {
+	"op": "addmerge",
+	"path": "/tags",
+	"value": ["fat"],
+	"file": "game:itemtypes/resource/fat-rendered.json",
+	"side": "server"
+  }
+]

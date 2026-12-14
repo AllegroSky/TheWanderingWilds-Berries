@@ -1,0 +1,80 @@
+[
+    /* -------------------------------- NUTRITION ------------------------------- */
+       {
+        "file": "expandedfoods:itemtypes/food/fruitleather.json",
+        "op": "addmerge",
+        "path": "/attributes/expandedNutritionProps",
+        "value": {
+            "twwberry:pressedmash-bearberry": { "saturation": 10, "health": 0.2, "foodcategory": "Fruit" },
+            "twwberry:pressedmash-snowberry": { "saturation": 10, "health": -0.1, "foodcategory": "Fruit" },
+            "twwberry:pressedmash-honeyberry": { "saturation": 135, "health": 0.1, "foodcategory": "Fruit" },
+            "twwberry:pressedmash-*": { "saturation":110, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-rosewater": { "saturation": 5, "health": 0.8, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-bearberry": { "saturation": 6.5, "health": 0.2, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-snowberry": { "saturation": 6.5, "health": -0.2, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-honeyberry": { "saturation": 14, "health": 0.1, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-*": { "saturation": 12, "health": 0.1, "foodcategory": "Fruit" },
+
+        },
+        "side": "server",
+    },
+    /* --------------------------------- VISUALS -------------------------------- */
+    {
+        "file": "expandedfoods:itemtypes/food/fruitleather.json",
+        "op": "addmerge",
+        "path": "/attributes/renderIngredientsByType/*-wet",
+        "value": {
+            "twwberry:pressedmash-*": {
+                "shape": "expandedfoods:shapes/item/food/fruitleather/wet.json",
+                "name": "type",
+                "textureMap": { "fruit": "{type}", "juice": "{type}juice" },
+            },
+        },
+        "side": "server",
+    },
+    {
+        "file": "expandedfoods:itemtypes/food/fruitleather.json",
+        "op": "addmerge",
+        "path": "/attributes/renderIngredientsByType/*-dried",
+        "value": { "twwberry:pressedmash-*": { "shape": "expandedfoods:shapes/item/food/fruitleather/dried.json", "name": "type", "textureMap": { "fruit": "{type}" } } },
+        "side": "server",
+    },
+    {
+        "file": "expandedfoods:itemtypes/food/fruitleather.json",
+        "op": "addmerge",
+        "path": "/attributes/renderIngredientsByType/*-sliced",
+        "value": { "twwberry:pressedmash-*": { "shape": "expandedfoods:shapes/item/food/fruitleather/sliced.json", "name": "type", "textureMap": { "fruit": "{type}" } } },
+        "side": "server",
+    },
+    {
+        "file": "expandedfoods:itemtypes/food/fruitleather.json",
+        "op": "addmerge",
+        "path": "/texturesByType/*-wet",
+        "value": {  
+            "bearberry": { "base": "twwberry:item/mash/bearberry" },
+            "chokecherry": { "base": "twwberry:item/mash/chokecherry" },
+            "honeyberry": { "base": "twwberry:item/mash/honeyberry" },
+            "salmonberry": { "base": "twwberry:item/mash/salmonberry" },
+            "saskatoon": { "base": "twwberry:item/mash/saskatoon" },
+            "seabuckthorn": { "base": "twwberry:item/mash/seabuckthorn" },
+            "snowberry": { "base": "twwberry:item/mash/snowberry" },
+        },
+        "side": "server",
+    },
+    {
+        "file": "expandedfoods:itemtypes/food/fruitleather.json",
+        "op": "addmerge",
+        "path": "/texturesByType/@*-(dried|sliced)",
+        "value": {
+            "bearberry": { "base": "twwberry:item/mash/bearberry", "overlays": ["game:item/fruitleather"] },
+            "chokecherry": { "base": "twwberry:item/mash/chokecherry", "overlays": ["game:item/fruitleather"] },
+            "honeyberry": { "base": "twwberry:item/mash/honeyberry", "overlays": ["game:item/fruitleather"] },
+            "salmonberry": { "base": "twwberry:item/mash/salmonberry", "overlays": ["game:item/fruitleather"] },
+            "saskatoon": { "base": "twwberry:item/mash/saskatoon", "overlays": ["game:item/fruitleather"] },
+            "seabuckthorn": { "base": "twwberry:item/mash/seabuckthorn", "overlays": ["game:item/fruitleather"] },
+            "snowberry": { "base": "twwberry:item/mash/snowberry", "overlays": ["game:item/fruitleather"] },
+   
+        },
+        "side": "server",
+    },
+]

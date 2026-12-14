@@ -1,0 +1,16 @@
+[
+    /* -------------------------------- NUTRITION ------------------------------- */
+    {
+        "file": "expandedfoods:itemtypes/food/mixing/candy.json",
+        "op": "addmerge",
+        "path": "/attributes/expandedNutritionPropsByType/*",
+        "value": {
+            "twwberry:fruitsyrupportion-rosewater": { "saturation": 5, "health": 0.8, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-bearberry": { "saturation": 6.5, "health": 0.2, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-snowberry": { "saturation": 6.5, "health": -0.2, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-honeyberry": { "saturation": 14, "health": 0.1, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-*": { "saturation": 12, "health": 0.1, "foodcategory": "Fruit" },
+        },
+        "side": "server",
+    },
+]

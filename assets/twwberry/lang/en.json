@@ -1,3 +1,225 @@
 {
-    "hello": "hello world!"
+	"game:tabname-wanderingwilds": "Wandering Wilds",
+
+	"itemdesc-fruit-beachrose": "Too dry to juice.",
+	"itemdesc-pressedmash-snowberry": "Only birds will eat this.",
+
+	//bushes
+	"twwberry:block-fruitingbush-grown-beachrose-*": "Beach rose bush",
+	"twwberry:block-fruitingbush-grown-bearberry-*": "Bearberry bush",
+	"twwberry:block-fruitingbush-grown-chokecherry-*": "Chokecherry bush",
+	"twwberry:block-fruitingbush-grown-honeyberry-*": "Honeyberry bush",
+	"twwberry:block-fruitingbush-grown-salmonberry-*": "Salmonberry bush",
+	"twwberry:block-fruitingbush-grown-saskatoon-*": "Saskatoon berry bush",
+	"twwberry:block-fruitingbush-grown-seabuckthorn-*": "Sea buckthorn bush",
+	"twwberry:block-fruitingbush-grown-snowberry-*": "Snowberry bush",
+
+	"twwberry:block-fruitingbush-wild-beachrose-*": "Wild beach rose bush",
+	"twwberry:block-fruitingbush-wild-bearberry-*": "Wild bearberry bush",
+	"twwberry:block-fruitingbush-wild-chokecherry-*": "Wild chokecherry bush",
+	"twwberry:block-fruitingbush-wild-honeyberry-*": "Wild honeyberry bush",
+	"twwberry:block-fruitingbush-wild-salmonberry-*": "Wild salmonberry bush",
+	"twwberry:block-fruitingbush-wild-saskatoon-*": "Wild saskatoon berry bush",
+	"twwberry:block-fruitingbush-wild-seabuckthorn-*": "Wild sea buckthorn bush",
+	"twwberry:block-fruitingbush-wild-snowberry-*": "Wild snowberry bush",
+
+	"twwberry:block-fruitingbushcutting-beachrose-*": "Beach rose cutting",
+	"twwberry:block-fruitingbushcutting-bearberry-*": "Bearberry cutting",
+	"twwberry:block-fruitingbushcutting-chokecherry-*": "Chokecherry cutting",
+	"twwberry:block-fruitingbushcutting-honeyberry-*": "Honeyberry cutting",
+	"twwberry:block-fruitingbushcutting-salmonberry-*": "Salmonberry cutting",
+	"twwberry:block-fruitingbushcutting-saskatoon-*": "Saskatoon berry cutting",
+	"twwberry:block-fruitingbushcutting-seabuckthorn-*": "Sea buckthorn cutting",
+	"twwberry:block-fruitingbushcutting-snowberry-*": "Snowberry cutting",
+
+	//ITEMS
+	//berries
+	"twwberry:item-fruit-beachrose": "Rosehips",
+	"twwberry:item-fruit-bearberry": "Bearberry",
+	"twwberry:item-fruit-chokecherry": "Chokecherry",
+	"twwberry:item-fruit-honeyberry": "Honeyberry",
+	"twwberry:item-fruit-salmonberry": "Salmonberry",
+	"twwberry:item-fruit-saskatoon": "Saskatoon berry",
+	"twwberry:item-fruit-seabuckthorn": "Sea buckthorn berry",
+	"twwberry:item-fruit-snowberry": "Snowberry",
+
+	//mash
+	"twwberry:item-pressedmash-bearberry-dry": "Dry bearberry mash",
+	"twwberry:item-pressedmash-chokecherry-dry": "Dry chokecherry mash",
+	"twwberry:item-pressedmash-honeyberry-dry": "Dry honeyberry mash",
+	"twwberry:item-pressedmash-salmonberry-dry": "Dry salmonberry mash",
+	"twwberry:item-pressedmash-saskatoon-dry": "Dry saskatoon berry mash",
+	"twwberry:item-pressedmash-seabuckthorn-dry": "Dry sea buckthorn berry mash",
+	"twwberry:item-pressedmash-snowberry-dry": "Dry snowberry mash",
+
+	"twwberry:item-pressedmash-bearberry-wet": "Wet bearberry mash",
+	"twwberry:item-pressedmash-chokecherry-wet": "Wet chokecherry mash",
+	"twwberry:item-pressedmash-honeyberry-wet": "Wet honeyberry mash",
+	"twwberry:item-pressedmash-salmonberry-wet": "Wet salmonberry mash",
+	"twwberry:item-pressedmash-saskatoon-wet": "Wet saskatoon berry mash",
+	"twwberry:item-pressedmash-seabuckthorn-wet": "Wet sea buckthorn berry mash",
+	"twwberry:item-pressedmash-snowberry-wet": "Wet snowberry mash",
+
+	//LIQUID
+	//juice
+
+	"twwberry:liquid-rosewater": "Rosehip tea",
+	"twwberry:liquid-juice-bearberry": "Bearberry juice",
+	"twwberry:liquid-juice-chokecherry": "Chokecherry juice",
+	"twwberry:liquid-juice-honeyberry": "Honeyberry juice",
+	"twwberry:liquid-juice-salmonberry": "Salmonberry juice",
+	"twwberry:liquid-juice-saskatoon": "Saskatoon berry juice",
+	"twwberry:liquid-juice-seabuckthorn": "Sea buckthorn berry juice",
+	"twwberry:liquid-juice-snowberry": "Snowberry juice",
+
+	"twwberry:incontainer-item-rosewater": "Rosehip tea",
+	"twwberry:incontainer-item-juice-bearberry": "Bearberry juice",
+	"twwberry:incontainer-item-juice-chokecherry": "Chokecherry juice",
+	"twwberry:incontainer-item-juice-honeyberry": "Honeyberry juice",
+	"twwberry:incontainer-item-juice-salmonberry": "Salmonberry juice",
+	"twwberry:incontainer-item-juice-saskatoon": "Saskatoon berry juice",
+	"twwberry:incontainer-item-juice-seabuckthorn": "Sea buckthorn berry juice",
+	"twwberry:incontainer-item-juice-snowberry": "Snowberry juice",
+
+	"twwberry:item-rosewater": "Rosehip tea",
+	"twwberry:item-juice-bearberry": "Bearberry juice",
+	"twwberry:item-juice-chokecherry": "Chokecherry juice",
+	"twwberry:item-juice-honeyberry": "Honeyberry juice",
+	"twwberry:item-juice-salmonberry": "Salmonberry juice",
+	"twwberry:item-juice-saskatoon": "Saskatoon berry juice",
+	"twwberry:item-juice-seabuckthorn": "Sea buckthorn berry juice",
+	"twwberry:item-juice-snowberry": "Snowberry juice",
+
+	//cider
+	"twwberry:liquid-cider-bearberry": "Bearberry wine",
+	"twwberry:liquid-cider-chokecherry": "Chokecherry wine",
+	"twwberry:liquid-cider-honeyberry": "Honeyberry wine",
+	"twwberry:liquid-cider-salmonberry": "Salmonberry wine",
+	"twwberry:liquid-cider-saskatoon": "Saskatoon berry wine",
+	"twwberry:liquid-cider-seabuckthorn": "Sea buckthorn wine",
+	"twwberry:liquid-cider-snowberry": "Snowberry wine",
+
+	"twwberry:incontainer-item-cider-bearberry": "Bearberry wine",
+	"twwberry:incontainer-item-cider-chokecherry": "Chokecherry wine",
+	"twwberry:incontainer-item-cider-honeyberry": "Honeyberry wine",
+	"twwberry:incontainer-item-cider-salmonberry": "Salmonberry wine",
+	"twwberry:incontainer-item-cider-saskatoon": "Saskatoon berry wine",
+	"twwberry:incontainer-item-cider-seabuckthorn": "Sea buckthorn wine",
+	"twwberry:incontainer-item-cider-snowberry": "Snowberry wine",
+
+	"twwberry:item-cider-bearberry": "Bearberry wine",
+	"twwberry:item-cider-chokecherry": "Chokecherry wine",
+	"twwberry:item-cider-honeyberry": "Honeyberry wine",
+	"twwberry:item-cider-salmonberry": "Salmonberry wine",
+	"twwberry:item-cider-saskatoon": "Saskatoon berry wine",
+	"twwberry:item-cider-seabuckthorn": "Sea buckthorn wine",
+	"twwberry:item-cider-snowberry": "Snowberry wine",
+
+	//spirits
+	"twwberry:liquid-spirit-bearberry": "Bearberry brandy",
+	"twwberry:liquid-spirit-chokecherry": "Chokecherry brandy",
+	"twwberry:liquid-spirit-honeyberry": "Honeyberry brandy",
+	"twwberry:liquid-spirit-salmonberry": "Salmonberry brandy",
+	"twwberry:liquid-spirit-saskatoon": "Saskatoon berry brandy",
+	"twwberry:liquid-spirit-seabuckthorn": "Sea buckthorn brandy",
+	"twwberry:liquid-spirit-snowberry": "Snowberry brandy",
+
+	"twwberry:incontainer-item-spirit-bearberry": "Bearberry brandy",
+	"twwberry:incontainer-item-spirit-chokecherry": "Chokecherry brandy",
+	"twwberry:incontainer-item-spirit-honeyberry": "Honeyberry brandy",
+	"twwberry:incontainer-item-spirit-salmonberry": "Salmonberry brandy",
+	"twwberry:incontainer-item-spirit-saskatoon": "Saskatoon berry brandy",
+	"twwberry:incontainer-item-spirit-seabuckthorn": "Sea buckthorn brandy",
+	"twwberry:incontainer-item-spirit-snowberry": "Snowberry brandy",
+
+	"twwberry:item-spirit-bearberry": "Bearberry brandy",
+	"twwberry:item-spirit-chokecherry": "Chokecherry brandy",
+	"twwberry:item-spirit-honeyberry": "Honeyberry brandy",
+	"twwberry:item-spirit-salmonberry": "Salmonberry brandy",
+	"twwberry:item-spirit-saskatoon": "Saskatoon berry brandy",
+	"twwberry:item-spirit-seabuckthorn": "Sea buckthorn brandy",
+	"twwberry:item-spirit-snowberry": "Snowberry brandy",
+
+	//IN MEALS
+	//items
+
+	"twwberry:recipeingredient-item-fruit-beachrose-insturmentalcase": "Rosehips",
+	"twwberry:recipeingredient-item-fruit-bearberry-insturmentalcase": "Bearberry",
+	"twwberry:recipeingredient-item-fruit-chokecherry-insturmentalcase": "Chokecherry",
+	"twwberry:recipeingredient-item-fruit-honeyberry-insturmentalcase": "Honeyberry",
+	"twwberry:recipeingredient-item-fruit-salmonberry-insturmentalcase": "Salmonberry",
+	"twwberry:recipeingredient-item-fruit-saskatoon-insturmentalcase": "Saskatoon berry",
+	"twwberry:recipeingredient-item-fruit-seabuckthorn-insturmentalcase": "Sea buckthorn",
+	"twwberry:recipeingredient-item-fruit-snowberry-insturmentalcase": "Snowberry",
+
+
+	//liquids
+	"twwberry:recipeingredient-item-juice-bearberry-topping": "bearberry juice",
+	"twwberry:recipeingredient-item-juice-chokecherry-topping": "chokecherry juice",
+	"twwberry:recipeingredient-item-juice-honeyberry-topping": "honeyberry juice",
+	"twwberry:recipeingredient-item-juice-salmonberry-topping": "salmonberry juice",
+	"twwberry:recipeingredient-item-juice-saskatoon-topping": "saskatoon berry juice",
+	"twwberry:recipeingredient-item-juice-seabuckthorn-topping": "sea buckthorn juice",
+	"twwberry:recipeingredient-item-juice-snowberry-topping": "snowberry juice",
+
+	"twwberry:recipeingredient-item-cider-bearberry-topping": "bearberry wine",
+	"twwberry:recipeingredient-item-cider-chokecherry-topping": "chokecherry wine",
+	"twwberry:recipeingredient-item-cider-honeyberry-topping": "honeyberry wine",
+	"twwberry:recipeingredient-item-cider-salmonberry-topping": "salmonberry wine",
+	"twwberry:recipeingredient-item-cider-saskatoon-topping": "saskatoon berry wine",
+	"twwberry:recipeingredient-item-cider-seabuckthorn-topping": "sea buckthorn wine",
+	"twwberry:recipeingredient-item-cider-snowberry-topping": "snowberry wine",
+
+	"game:meal-ingredient-soup-secondary-cider-bearberry": "bearberry wine",
+	"game:meal-ingredient-soup-secondary-cider-chokecherry": "chokecherry wine",
+	"game:meal-ingredient-soup-secondary-cider-honeyberry": "honeyberry wine",
+	"game:meal-ingredient-soup-secondary-cider-salmonberry": "salmonberry wine",
+	"game:meal-ingredient-soup-secondary-cider-saskatoon": "saskatoon berry wine",
+	"game:meal-ingredient-soup-secondary-cider-seabuckthorn": "sea buckthorn wine",
+	"game:meal-ingredient-soup-secondary-cider-snowberry": "snowberry wine",
+
+	//pie
+
+	"pie-single-twwberry:fruit-beachrose-raw": "Rosehip pie (raw)",
+	"pie-single-twwberry:fruit-beachrose-partbaked": "Rosehip pie (part-baked)",
+	"pie-single-twwberry:fruit-beachrose-perfect": "Rosehip pie",
+	"pie-single-twwberry:fruit-beachrose-charred": "Rosehip pie (charred)",
+
+	"pie-single-twwberry:fruit-bearberry-raw": "Bearberry pie (raw)",
+	"pie-single-twwberry:fruit-bearberry-partbaked": "Bearberry pie (part-baked)",
+	"pie-single-twwberry:fruit-bearberry-perfect": "Bearberry pie",
+	"pie-single-twwberry:fruit-bearberry-charred": "Bearberry pie (charred)",
+
+	"pie-single-twwberry:fruit-chokecherry-raw": "Chokecherry pie (raw)",
+	"pie-single-twwberry:fruit-chokecherry-partbaked": "Chokecherry pie (part-baked)",
+	"pie-single-twwberry:fruit-chokecherry-perfect": "Chokecherry pie",
+	"pie-single-twwberry:fruit-chokecherry-charred": "Chokecherry pie (charred)",
+
+	"pie-single-twwberry:fruit-honeyberry-raw": "Honeyberry pie (raw)",
+	"pie-single-twwberry:fruit-honeyberry-partbaked": "Honeyberry pie (part-baked)",
+	"pie-single-twwberry:fruit-honeyberry-perfect": "Honeyberry pie",
+	"pie-single-twwberry:fruit-honeyberry-charred": "Honeyberry pie (charred)",
+
+	"pie-single-twwberry:fruit-salmonberry-raw": "Salmonberry pie (raw)",
+	"pie-single-twwberry:fruit-salmonberry-partbaked": "Salmonberry pie (part-baked)",
+	"pie-single-twwberry:fruit-salmonberry-perfect": "Salmonberry pie",
+	"pie-single-twwberry:fruit-salmonberry-charred": "Salmonberry pie (charred)",
+
+	"pie-single-twwberry:fruit-saskatoon-raw": "Saskatoon berry pie (raw)",
+	"pie-single-twwberry:fruit-saskatoon-partbaked": "Saskatoon berry pie (part-baked)",
+	"pie-single-twwberry:fruit-saskatoon-perfect": "Saskatoon berry pie",
+	"pie-single-twwberry:fruit-saskatoon-charred": "Saskatoon berry pie (charred)",
+
+	"pie-single-twwberry:fruit-seabuckthorn-raw": "Sea buckthorn berry pie (raw)",
+	"pie-single-twwberry:fruit-seabuckthorn-partbaked": "Sea buckthorn berry pie (part-baked)",
+	"pie-single-twwberry:fruit-seabuckthorn-perfect": "Sea buckthorn berry pie",
+	"pie-single-twwberry:fruit-seabuckthorn-charred": "Sea buckthorn berry pie (charred)",
+
+	"pie-single-twwberry:fruit-snowberry-raw": "Snowberry pie (raw)",
+	"pie-single-twwberry:fruit-snowberry-partbaked": "Snowberry pie (part-baked)",
+	"pie-single-twwberry:fruit-snowberry-perfect": "Snowberry pie",
+	"pie-single-twwberry:fruit-snowberry-charred": "Snowberry pie (charred)"
+
+
+
 }

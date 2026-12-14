@@ -1,0 +1,81 @@
+[
+    /* -------------------------------- NUTRITION ------------------------------- */
+    {
+        "file": "expandedfoods:itemtypes/food/mixing/stuffedpepper.json",
+        "op": "addmerge",
+        "path": "/attributes/expandedNutritionProps",
+        "value": {
+            "twwberry:fruitsyrupportion-rosewater": { "saturation": 5, "health": 0.8, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-bearberry": { "saturation": 6.5, "health": 0.2, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-snowberry": { "saturation": 6.5, "health": -0.2, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-honeyberry": { "saturation": 14, "health": 0.1, "foodcategory": "Fruit" },
+            "twwberry:fruitsyrupportion-*": { "saturation": 12, "health": 0.1, "foodcategory": "Fruit" },
+        },
+        "side": "server",
+    },
+    /* --------------------------------- VISUALS -------------------------------- */
+
+    {
+        "file": "expandedfoods:itemtypes/food/mixing/stuffedpepper.json",
+        "op": "addmerge",
+        "path": "/attributes/renderIngredientsByType/*-raw",
+        "value": { "twwberry:dryfruit-*": { "shape": "expandedfoods:shapes/item/food/stuffedbellpepper/fruit.json", "name": "fruit", "textureMap": { "fruit": "{fruit}" } } },
+        "side": "server",
+    },
+    {
+        "file": "expandedfoods:itemtypes/food/mixing/stuffedpepper.json",
+        "op": "addmerge",
+        "path": "/attributes/renderIngredientsByType/*",
+        "value": { "twwberry:dryfruit-*": { "shape": "expandedfoods:shapes/item/food/stuffedbellpepper/fruit.json", "name": "fruit", "textureMap": { "fruit": "{fruit}" } } },
+        "side": "server",
+    },
+
+    {
+        "file": "expandedfoods:itemtypes/food/mixing/stuffedpepper.json",
+        "op": "addmerge",
+        "path": "/texturesByType/*-bare-*",
+        "value": {
+            "beachrose": { "base": "twwberry:item/fill/beachrose" },
+            "bearberry": { "base": "twwberry:item/fill/bearberry" },
+            "chokecherry": { "base": "twwberry:item/fill/chokecherry" },
+            "honeyberry": { "base": "twwberry:item/fill/honeyberry" },
+            "salmonberry": { "base": "twwberry:item/fill/salmonberry" },
+            "saskatoon": { "base": "twwberry:item/fill/saskatoon" },
+            "seabuckthorn": { "base": "twwberry:item/fill/seabuckthorn" },
+            "snowberry": { "base": "twwberry:item/fill/snowberry" },
+        },
+        "side": "server",
+    },
+    {
+        "file": "expandedfoods:itemtypes/food/mixing/stuffedpepper.json",
+        "op": "addmerge",
+        "path": "/texturesByType/@*-(syruppartbaked|syrupcooked|syrupcharred)",
+        "value": {
+            "beachrose": { "base": "twwberry:item/fill/beachrose" },
+            "bearberry": { "base": "twwberry:item/fill/bearberry" },
+            "chokecherry": { "base": "twwberry:item/fill/chokecherry" },
+            "honeyberry": { "base": "twwberry:item/fill/honeyberry" },
+            "salmonberry": { "base": "twwberry:item/fill/salmonberry" },
+            "saskatoon": { "base": "twwberry:item/fill/saskatoon" },
+            "seabuckthorn": { "base": "twwberry:item/fill/seabuckthorn" },
+            "snowberry": { "base": "twwberry:item/fill/snowberry" },
+        },
+        "side": "server",
+    },
+    {
+        "file": "expandedfoods:itemtypes/food/mixing/stuffedpepper.json",
+        "op": "addmerge",
+        "path": "/texturesByType/*",
+        "value": {
+            "beachrose": { "base": "twwberry:item/fill/beachrose" },
+            "bearberry": { "base": "twwberry:item/fill/bearberry" },
+            "chokecherry": { "base": "twwberry:item/fill/chokecherry" },
+            "honeyberry": { "base": "twwberry:item/fill/honeyberry" },
+            "salmonberry": { "base": "twwberry:item/fill/salmonberry" },
+            "saskatoon": { "base": "twwberry:item/fill/saskatoon" },
+            "seabuckthorn": { "base": "twwberry:item/fill/seabuckthorn" },
+            "snowberry": { "base": "twwberry:item/fill/snowberry" },
+        },
+        "side": "server",
+    },
+]

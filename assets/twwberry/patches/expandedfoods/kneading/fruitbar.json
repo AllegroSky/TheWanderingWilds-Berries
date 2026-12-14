@@ -1,0 +1,66 @@
+[
+    /* ---------------------------------- FRUIT --------------------------------- */
+    {
+        "file": "expandedfoods:recipes/kneading/fruitbar.json",
+        "op": "addmerge",
+        "path": "/0/ingredients/1/inputs",
+        "value": [
+            { "type": "item", "code": "twwberry:candiedfruit-*", "quantity": 1 },
+            { "type": "item", "code": "twwberry:fruit-*", "quantity": 1 },
+            { "type": "item", "code": "twwberry:dryfruit-*", "quantity": 1 },
+        ],
+        "side": "server", "dependsOn": [{ "modid": "expandedfoods" } ]
+    },
+        {
+        "file": "expandedfoods:recipes/kneading/fruitbar.json",
+        "op": "addmerge",
+        "path": "/1/ingredients/1/inputs",
+        "value": [
+            { "type": "item", "code": "twwberry:candiedfruit-*", "quantity": 1 },
+            { "type": "item", "code": "twwberry:fruit-*", "quantity": 1 },
+            { "type": "item", "code": "twwberry:dryfruit-*", "quantity": 1 },
+        ],
+        "side": "server", "dependsOn": [{ "modid": "expandedfoods" } ]
+    },
+
+    /* ---------------------------- GELATIN / YOGURT ---------------------------- */
+       {
+        "file": "expandedfoods:recipes/kneading/fruitbar.json",
+        "op": "addmerge",
+        "path": "/0/ingredients/2/inputs",
+        "value": [
+            { "type": "item", "code": "twwberry:gelatin-*", "quantity": 1 },
+            { "type": "item", "code": "twwberry:yogurt-*", "quantity": 10 },
+        ],
+        "side": "server", "dependsOn": [{ "modid": "expandedfoods" } ]
+    },
+       {
+        "file": "expandedfoods:recipes/kneading/fruitbar.json",
+        "op": "addmerge",
+        "path": "/1/ingredients/2/inputs",
+        "value": [
+            { "type": "item", "code": "twwberry:gelatin-*", "quantity": 1 },
+            { "type": "item", "code": "twwberry:yogurt-*", "quantity": 10 },
+        ],
+        "side": "server", "dependsOn": [{ "modid": "expandedfoods" } ]
+    },
+    /* ---------------------------------- SYRUP --------------------------------- */
+     {
+        "file": "expandedfoods:recipes/kneading/fruitbar.json",
+        "op": "addmerge",
+        "path": "/0/ingredients/3/inputs",
+        "value": [
+            { "type": "item", "code": "twwberry:fruitsyrup-*", "quantity": 10 },
+        ],
+        "side": "server", "dependsOn": [{ "modid": "expandedfoods" } ]
+    },
+       {
+        "file": "expandedfoods:recipes/kneading/fruitbar.json",
+        "op": "addmerge",
+        "path": "/1/ingredients/3/inputs",
+        "value": [
+            { "type": "item", "code": "twwberry:fruitsyrup-*", "quantity": 10 },
+        ],
+        "side": "server", "dependsOn": [{ "modid": "expandedfoods" } ]
+    },
+]
